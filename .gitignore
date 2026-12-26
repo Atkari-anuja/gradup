@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.ipynb_checkpoints/
+.streamlit/secrets.toml
+data/raw/*.csv
+data/processed/*.csv
+models/*.joblib
+data/*.db
+.env

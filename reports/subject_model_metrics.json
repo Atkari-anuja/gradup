@@ -1,0 +1,33 @@
+{
+  "best_model": "Linear Regression",
+  "rows": 991,
+  "test_rows": 202,
+  "models": {
+    "Linear Regression": {
+      "cv_RMSE": 0.9289982273008773,
+      "MAE": 0.71068513143776,
+      "MSE": 0.893464887077004,
+      "RMSE": 0.945232715830871,
+      "R2": 0.8908396374221799
+    },
+    "Random Forest": {
+      "cv_RMSE": 0.9979079641460948,
+      "MAE": 0.7774413508519366,
+      "MSE": 1.013458359784989,
+      "RMSE": 1.0067066900468027,
+      "R2": 0.8761792616455473
+    },
+    "Gradient Boosting": {
+      "cv_RMSE": 0.9890109657483352,
+      "MAE": 0.7444951409517124,
+      "MSE": 0.9866175498944573,
+      "RMSE": 0.9932862376447472,
+      "R2": 0.8794585763471224
+    }
+  },
+  "latest_test_baseline_MAE": 0.7079207920792079,
+  "interval_level": 0.8,
+  "coverage": 0.8613861386138614,
+  "mean_width_out_of_100": 13.881279843943709,
+  "units": "errors are on the dataset's 0-20 scale"
+}
