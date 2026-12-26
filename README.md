@@ -2,6 +2,8 @@
 
 *Your Grades. Your Growth. Your Future.*
 
+**Live demo:** https://gradup-performance-predictor.streamlit.app/
+
 ## Admin
 Dashboard, Students, Analytics, Dataset & Model and Reports pages, all view and download only.
 Admin records are read through a read-only SQLite connection.
